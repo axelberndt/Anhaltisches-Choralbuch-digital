@@ -4,7 +4,7 @@
   <meiHead>
     <fileDesc>
       <titleStmt>
-        <title xml:id="sngttl"> 
+        <title xml:id="sngttl">
           <titlePart type="number">86</titlePart>
           <titlePart type="main">Ich bete an die Macht der Liebe</titlePart>
         </title>
@@ -96,8 +96,12 @@
     <body xml:id="m-24">
       <mdiv xml:id="m-25">
         <score xml:id="m-27">
-          <scoreDef xml:id="m-28" meter.count="3" meter.unit="4">
-            <keySig sig="0"/>
+          <scoreDef xml:id="m-28" keysig="0" key.pname="c" key.mode="major">
+                  <meterSig xml:id="m-29b" count="3" unit="4"/>
+                  <pgHead func="first">
+                     <rend halign="left" valign="top" fontsize="large" fontweight="bold">86. Ich bete an die Macht der Liebe.</rend>
+                     <rend halign="right" valign="bottom" fontsize="small">Comp. von Bortniansky. <rend fontweight="bold">1752-1826</rend>.</rend>
+                  </pgHead>
             <staffGrp symbol="brace" bar.thru="true" xml:id="m-29">
               <staffDef n="1" lines="5">
                 <clef shape="G" line="2"/>

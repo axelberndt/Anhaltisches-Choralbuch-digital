@@ -4,7 +4,7 @@
   <meiHead>
     <fileDesc>
       <titleStmt>
-        <title xml:id="sngttl"> 
+        <title xml:id="sngttl">
           <titlePart type="number">115</titlePart>
           <titlePart type="main">Mach's mit mir Gott nach deiner Güt'</titlePart>
         </title>
@@ -96,8 +96,12 @@
     <body xml:id="m-24">
       <mdiv xml:id="m-25">
         <score xml:id="m-27">
-          <scoreDef xml:id="m-28" meter.count="4" meter.sym="common" meter.unit="4">
-            <keySig sig="3f"/>
+          <scoreDef xml:id="m-28" keysig="3f" key.pname="e" key.accid="f" key.mode="major">
+                  <meterSig xml:id="m-29b" sym="common" count="4" unit="4"/>
+                  <pgHead func="first">
+                     <rend halign="left" valign="top" fontsize="large" fontweight="bold">115. Mach's mit mir Gott nach deiner Güt'.</rend>
+                     <rend halign="right" valign="bottom" fontsize="small"> Comp. v. Johann Hermann Schein. <rend fontweight="bold">1620</rend>.</rend>
+                  </pgHead>
             <staffGrp symbol="brace" bar.thru="true" xml:id="m-29">
               <staffDef n="1" lines="5">
                 <clef shape="G" line="2"/>

@@ -94,8 +94,12 @@
     <body xml:id="m-24">
       <mdiv xml:id="m-25">
         <score xml:id="m-27">
-          <scoreDef xml:id="m-28" meter.count="4" meter.sym="common" meter.unit="4">
-            <keySig sig="1f"/>
+          <scoreDef xml:id="m-28" keysig="1f" key.pname="f" key.mode="major">
+             <meterSig xml:id="m-29b" sym="common" count="4" unit="4"/>
+                  <pgHead func="first">
+                     <rend halign="left" valign="top" fontsize="large" fontweight="bold">11<rend rend="sup">b</rend>. An Wasserflüssen Babylon.</rend>
+                     <rend halign="left" valign="bottom" fontsize="small" fontweight="bold">Ursprüngliche Form.</rend>
+                  </pgHead>
             <staffGrp symbol="brace" bar.thru="true" xml:id="m-29">
               <staffDef n="1" lines="5">
                 <clef shape="G" line="2"/>

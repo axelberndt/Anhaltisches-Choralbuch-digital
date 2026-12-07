@@ -4,7 +4,7 @@
   <meiHead>
     <fileDesc>
       <titleStmt>
-        <title xml:id="sngttl"> 
+        <title xml:id="sngttl">
           <titlePart type="number">16</titlePart>
           <titlePart type="main">Aufersteh'n, ja aufersteh'n wirst du</titlePart>
         </title>
@@ -96,8 +96,12 @@
     <body xml:id="m-24">
       <mdiv xml:id="m-25">
         <score xml:id="m-27">
-          <scoreDef xml:id="m-28" meter.count="4" meter.sym="common" meter.unit="4">
-            <keySig sig="3s"/>
+          <scoreDef xml:id="m-28" keysig="3s" key.pname="a" key.mode="major">
+             <meterSig xml:id="m-29b" sym="common" count="4" unit="4"/>
+                  <pgHead func="first">
+                     <rend halign="left" valign="top" fontsize="large" fontweight="bold">16. Aufersteh'n, ja aufersteh'n wirst du.</rend>
+                     <rend halign="right" valign="bottom" fontsize="small">Em. Bach: Neue Mel. zum Hamburger <lb/> Gsgb. <rend fontweight="bold">1787</rend>.</rend>
+                  </pgHead>
             <staffGrp symbol="brace" bar.thru="true" xml:id="m-29">
               <staffDef n="1" lines="5">
                 <clef shape="G" line="2"/>

@@ -1,46 +1,109 @@
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-CMN.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0" ?>
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-CMN.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron" ?>
 <mei xmlns="http://www.music-encoding.org/ns/mei" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="m-1" meiversion="5.1">
-  <meiHead xml:id="m-2">
-    <fileDesc xml:id="m-3">
-      <titleStmt xml:id="m-4">
-        <title xml:id="m-17">74. Herr Jesu Christ, mein's Lebens Licht.\n\      O Jesu Christ,</title>
-        <respStmt xml:id="m-18">
-          <persName xml:id="m-19"/>
-        </respStmt>
-      </titleStmt>
-      <pubStmt xml:id="m-20">
-        <availability xml:id="m-21">
-                    <useRestrict xml:id="m-22"/>
-                </availability>
-      </pubStmt>
-    </fileDesc>
-    <encodingDesc xml:id="m-5">
-      <appInfo xml:id="m-6">
-        <application xml:id="m-7" type="music-notation-software" version="20250700">
-          <name xml:id="m-8" type="application">Sibelius</name>
-          <name xml:id="m-9" type="operating-system">Windows</name>
-        </application>
-        <application xml:id="m-10" isodate="2026-10-30T05:08:45Z" label="sibmei5" type="export-plugin" version="5.0.1">
-          <name xml:id="m-11">Sibelius to MEI 5.1 Exporter</name>
-        </application>
-        <application xml:id="m-12" label="NGB8A27Export" type="sibmei-extension">
-          <name xml:id="m-13">NGB 8A27 MEI Export</name>
-        </application>
-      </appInfo>
-    </encodingDesc>
-    <workList xml:id="m-14">
-      <work xml:id="m-15">
-        <title xml:id="m-16">74. Herr Jesu Christ, mein's Lebens Licht.\n\      O Jesu Christ,</title>
-      </work>
-    </workList>
-  </meiHead>
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title xml:id="sngttl">
+               <titlePart type="number">74</titlePart>
+               <titlePart type="main">Herr Jesu Christ, mein's Lebens Licht</titlePart>
+               <titlePart type="alternative">O Jesu Christ, mein's Lebens Licht</titlePart>
+            </title>
+            <respStmt>
+               <persName role="composer_melody" xml:id="cmpsrMld">unknown</persName>
+               <persName role="composer_harmonization" xml:id="cmpsrHrm" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="1163056774">Rudolf Haase</persName>
+               <persName role="encoder_metadata">Aida Amiryan-Stein</persName>
+               <persName role="encoder_music" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="1384097120">Thomas Weber</persName>
+            </respStmt>
+         </titleStmt>
+         <pubStmt>
+            <respStmt>
+               <resp>publisher</resp>
+               <corpName auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="1397110007">
+                  <abbr>KIO</abbr>
+                  <expan>KreativInstitut.OWL</expan>
+                  <address>
+                     <addrLine>Bielefelder Str. 66a</addrLine>
+                     <addrLine>32756 Detmold</addrLine>
+                     <addrLine>Germany</addrLine>
+                  </address>
+                  <ptr label="WWW" target="https://kreativ.institute/de"/>
+                  <persName role="editor" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="135520258">Axel Berndt</persName>
+                  <persName role="editor">Aida Amiryan-Stein</persName>
+               </corpName>
+               <corpName>
+                  <name>Notengrafik Berlin</name>
+                  <address>
+                     <addrLine>Friedrichstraße 23a</addrLine>
+                     <addrLine>10969 Berlin</addrLine>
+                     <addrLine>Germany</addrLine>
+                  </address>
+                  <ptr label="WWW" target="https://notengrafik.com"/>
+               </corpName>
+               <persName role="editor" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="1384097120">Thomas Weber</persName>
+            </respStmt>
+            <pubPlace>
+               <geogName auth="geonames" auth.uri="https://www.geonames.org/" codedval="2817537">Detmold</geogName>
+            </pubPlace>
+            <date isodate="2026">2026</date>
+            <availability>
+               <identifier auth="Creative Commons" auth.uri="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</identifier>
+            </availability>
+         </pubStmt>
+      </fileDesc>
+      <encodingDesc>
+         <projectDesc>
+            <p>Anhaltisches Choralbuch</p>
+            <p>Digital Edition</p>
+         </projectDesc>
+      </encodingDesc>
+      <workList>
+         <work n="74">
+            <title sameas="#sngttl"/>
+            <composer>
+               <persName sameas="#cmpsrMld"/>
+               <persName sameas="#cmpsrHrm"/>
+            </composer>
+            <creation label="Melodic Origin">
+               Ursprüngliche Form. <bibl><persName role="editor" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="124647839">Joseph Clauderus</persName>: <title auth.uri="https://gesangbuchbibliographie.uni-mainz.de/" codedval="1885993616">Psalmodia Nova</title>. <date isodate="1630">1630</date>.</bibl>
+            </creation>
+         </work>
+      </workList>
+      <manifestationList>
+         <manifestation>
+            <biblList>
+               <biblStruct>
+                  <monogr>
+                     <imprint>
+                        <title type="main" xml:lang="de">Anhaltisches Choralbuch</title>
+                        <persName role="author" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="1163056774">Rudolf Haase</persName>
+                        <corpName role="publisher" auth="GND" auth.uri="https://d-nb.info/gnd/" codedval="2009855-8">Otto Schulze</corpName>
+                        <geogName auth="geonames" auth.uri="https://www.geonames.org/" codedval="2885237">Köthen</geogName>
+                        <corpName role="engraver printer" auth="GND" auth.uri="https://d-nb.info/gnd/" codedval="64766-4">Breitkopf und Härtel</corpName>
+                        <geogName auth="geonames" auth.uri="https://www.geonames.org/" codedval="2879139">Leipzig</geogName>
+                        <bibl>
+                           <edition n="2">2nd</edition>
+                           <date notbefore="1901-12-31" evidence="preface">1902</date>
+                           <biblScope unit="page">47</biblScope>
+                        </bibl>
+                     </imprint>
+                  </monogr>
+               </biblStruct>
+            </biblList>
+         </manifestation>
+      </manifestationList>
+   </meiHead>
   <music xml:id="m-23">
     <body xml:id="m-24">
       <mdiv xml:id="m-25">
         <score xml:id="m-27">
-          <scoreDef xml:id="m-28" meter.count="3" meter.unit="4">
-            <keySig sig="3s"/>
+          <scoreDef xml:id="m-28" keysig="3s" key.pname="a" key.mode="major">
+                  <meterSig xml:id="m-29b" count="3" unit="4"/>
+                  <pgHead func="first">
+                     <rend halign="left" valign="top" fontsize="large" fontweight="bold">74. Herr Jesu Christ, mein's Lebens Licht. <lb/> O Jesu Christ</rend>
+                     <rend halign="left" valign="top" fontsize="small" fontweight="bold">Ursprüngl. Form.</rend>
+                     <rend halign="right" valign="bottom" fontsize="small">Joseph Clauderus: <lb/> Psalmodia Nova. <rend fontweight="bold">1630</rend>.</rend>
+                  </pgHead>
             <staffGrp symbol="brace" bar.thru="true" xml:id="m-29">
               <staffDef n="1" lines="5">
                 <clef shape="G" line="2"/>
