@@ -101,7 +101,7 @@
                <scoreDef xml:id="m-28" keysig="1f" key.pname="f" key.mode="major">
                   <meterSig xml:id="m-29b" count="3" unit="4"/>
                   <pgHead func="first">
-                     <rend halign="left" valign="top" fontsize="large" fontweight="bold">28. Den die Hirten lobten sehre. <rend fontsize="x-small" fontweight="bold">(Kommt und lasst uns Christum ehren.)</rend></rend>
+                     <rend halign="left" valign="top" fontsize="large" fontweight="bold">28. Den die Hirten lobten sehre. <rend fontsize="small" fontweight="bold">(Kommt und lasst uns Christum ehren.)</rend></rend>
                      <rend halign="left" valign="bottom" fontsize="small" fontweight="bold"><choice><corr>Quem</corr><sic>Ouem</sic></choice> pastores laudavere.</rend>
                      <rend halign="left" valign="bottom" fontsize="small">Ursprüngliche Form.</rend>
                      <rend halign="right" valign="bottom" fontsize="small">Mel. vorreformatorisch aus d. <rend fontweight="bold">14</rend>. Jahrh.</rend>
@@ -211,7 +211,7 @@
                            <note xml:id="m-109" dur="2" oct="3" pname="c"/>
                         </layer>
                      </staff>
-                     <caesura xml:id="m-110" glyph.auth="smufl" glyph.num="U+E4D1" ho="4" tstamp="2" part="%all" staff="1 2"/>
+                     <caesura xml:id="m-110" glyph.auth="smufl" glyph.num="U+E4D1" startid="#m-101" part="%all" staff="1 2"/>
                   </measure>
                   <measure xml:id="m-111" n="5">
                      <staff xml:id="m-112" n="1">
@@ -306,7 +306,7 @@
                            <note xml:id="m-173" dur="2" oct="3" pname="c"/>
                         </layer>
                      </staff>
-                     <caesura xml:id="m-174" glyph.auth="smufl" glyph.num="U+E4D1" ho="4" tstamp="2" part="%all" staff="1 2"/>
+                     <caesura xml:id="m-174" glyph.auth="smufl" glyph.num="U+E4D1" startid="#m-165" part="%all" staff="1 2"/>
                   </measure>
                   <measure xml:id="m-176" n="9">
                      <staff xml:id="m-177" n="1">
@@ -405,7 +405,7 @@
                            <note xml:id="m-241" dur="2" oct="3" pname="f"/>
                         </layer>
                      </staff>
-                     <caesura xml:id="m-242" glyph.auth="smufl" glyph.num="U+E4D1" ho="4" tstamp="2" part="%all" staff="1 2"/>
+                     <caesura xml:id="m-242" glyph.auth="smufl" glyph.num="U+E4D1" startid="#m-233" part="%all" staff="1 2"/>
                   </measure>
                   <measure xml:id="m-243" n="13">
                      <staff xml:id="m-244" n="1">

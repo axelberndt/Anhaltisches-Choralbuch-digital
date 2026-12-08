@@ -193,7 +193,7 @@
                            </note>
                         </layer>
                      </staff>
-                     <caesura xml:id="m-103" glyph.auth="smufl" glyph.num="U+E4D1" ho="4" tstamp="1" part="%all" staff="1 2"/>
+                     <caesura xml:id="m-103" glyph.auth="smufl" glyph.num="U+E4D1" startid="#m-90" part="%all" staff="1 2"/>
                   </measure>
                   <measure xml:id="m-104" n="4">
                      <staff xml:id="m-105" n="1">
@@ -249,7 +249,7 @@
                            <note xml:id="m-143" dur="2" oct="2" pname="f"/>
                         </layer>
                      </staff>
-                     <caesura xml:id="m-144" glyph.auth="smufl" glyph.num="U+E4D1" ho="4" tstamp="3" part="%all" staff="1 2"/>
+                     <caesura xml:id="m-144" glyph.auth="smufl" glyph.num="U+E4D1" startid="#m-134" part="%all" staff="1 2"/>
                   </measure>
                   <measure xml:id="m-145" n="6">
                      <staff xml:id="m-146" n="1">
@@ -332,7 +332,7 @@
                            </note>
                         </layer>
                      </staff>
-                     <caesura xml:id="m-202" glyph.auth="smufl" glyph.num="U+E4D1" ho="4" tstamp="1" part="%all" staff="1 2"/>
+                     <caesura xml:id="m-202" glyph.auth="smufl" glyph.num="U+E4D1" startid="#m-189" part="%all" staff="1 2"/>
                   </measure>
                   <measure xml:id="m-204" n="9">
                      <staff xml:id="m-205" n="1">
@@ -388,7 +388,7 @@
                            <note xml:id="m-243" dur="2" oct="2" pname="f"/>
                         </layer>
                      </staff>
-                     <caesura xml:id="m-244" glyph.auth="smufl" glyph.num="U+E4D1" ho="4" tstamp="3" part="%all" staff="1 2"/>
+                     <caesura xml:id="m-244" glyph.auth="smufl" glyph.num="U+E4D1" startid="#m-234" part="%all" staff="1 2"/>
                   </measure>
                   <measure xml:id="m-245" n="11">
                      <staff xml:id="m-246" n="1">
@@ -539,7 +539,7 @@
                            <note xml:id="m-352" dur="2" oct="2" pname="g"/>
                         </layer>
                      </staff>
-                     <caesura xml:id="m-353" glyph.auth="smufl" glyph.num="U+E4D1" ho="4" tstamp="1" part="%all" staff="1 2"/>
+                     <caesura xml:id="m-353" glyph.auth="smufl" glyph.num="U+E4D1" startid="#m-340" part="%all" staff="1 2"/>
                   </measure>
                   <measure xml:id="m-354" n="16">
                      <staff xml:id="m-355" n="1">
@@ -596,7 +596,7 @@
                            <note xml:id="m-393" dur="2" oct="2" pname="f"/>
                         </layer>
                      </staff>
-                     <caesura xml:id="m-394" glyph.auth="smufl" glyph.num="U+E4D1" ho="4" tstamp="3" part="%all" staff="1 2"/>
+                     <caesura xml:id="m-394" glyph.auth="smufl" glyph.num="U+E4D1" startid="#m-385" part="%all" staff="1 2"/>
                   </measure>
                </section>
             </score>
