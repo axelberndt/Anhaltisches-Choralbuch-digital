@@ -524,7 +524,6 @@
                            <slur xml:id="m-450" endid="#m-443" layer="2" staff="2" startid="#m-441"/>
                            <fermata xml:id="m-451" form="inv" layer="1 2" shape="curved" staff="2" startid="#m-444" place="below"/>
                            <tie xml:id="m-422r1" endid="#m-424" startid="#m-421"/>
-                           <!-- <tie xml:id="m-456r1" endid="#m-458" startid="#m-455"/> -->
                         </measure>
                         <measure xml:id="m-555r1" metcon="false" n="14" right="end">
                            <staff xml:id="m-556" n="1">
