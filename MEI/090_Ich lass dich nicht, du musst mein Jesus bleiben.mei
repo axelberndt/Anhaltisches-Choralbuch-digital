@@ -103,6 +103,7 @@
                      <rend halign="left" valign="top" fontsize="large" fontweight="bold">90. Ich lass dich nicht, du musst mein Jesus bleiben.</rend>
                      <rend halign="right" valign="bottom" fontsize="small">J. B. Reimann. Mel. Sammlung <lb/> evang. Lieder, <rend fontweight="bold">1747</rend>.</rend>
                   </pgHead>
+                  <pgFoot func="first"><rend halign="left" valign="bottom" fontsize="normal">* Im Gesangbuch ist diese Wiederholung unbeachtet geblieben, die Gemeinde wird jedoch leicht dieselbe bemerken.</rend></pgFoot>
                   <staffGrp symbol="brace" bar.thru="true" xml:id="m-29">
                      <staffDef n="1" lines="5">
                         <clef shape="G" line="2"/>
@@ -132,7 +133,6 @@
                            <note xml:id="m-55" dur="4" oct="3" pname="d"/>
                         </layer>
                      </staff>
-                     <annot xml:id="m-49" layer="1" staff="1" startid="#m-47" tstamp="1">TODO: Footnote encoding; * Im Gesangbuch ist die Wiedrholung unbeachtet geblieben, die Gemeinde wird jedoch leicht dieselbe merken.</annot>
                   </measure>
                   <measure xml:id="m-59" n="1">
                      <staff xml:id="m-60" n="1">
@@ -659,7 +659,6 @@
                            <note xml:id="m-431" dur="4" oct="3" pname="e"/>
                         </layer>
                      </staff>
-                     <annot xml:id="m-418" layer="2" staff="1" startid="#m-408" tstamp="1">TODO: Footnote encoding; * Im Gesangbuch ist diese Wiederholung unbeachtet geblieben, die Gemeinde wird jedoch leicht dieselbe bemerken.</annot>
                   </measure>
                   <measure xml:id="m-432" n="14">
                      <staff xml:id="m-433" n="1">
@@ -863,7 +862,7 @@
                         <layer xml:id="m-569" n="1">
                            <note xml:id="m-571" dots="1" dur="2" oct="4" pname="d">
                               <verse xml:id="m-573" n="1">
-                                 <syl xml:id="m-574">nicht.*</syl>
+                                 <syl xml:id="m-574">nicht. *</syl>
                               </verse>
                            </note>
                         </layer>

@@ -1,89 +1,87 @@
-<?xml-model href="https://music-encoding.org/schema/5.1/mei-CMN.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0" ?>
-<?xml-model href="https://music-encoding.org/schema/5.1/mei-CMN.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron" ?>
-<mei xmlns="http://www.music-encoding.org/ns/mei" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="m-1" meiversion="5.1">
-   <meiHead>
-      <fileDesc>
-         <titleStmt>
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-CMN.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0" ?><?xml-model href="https://music-encoding.org/schema/5.1/mei-CMN.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron" ?><mei xml:id="m-1" meiversion="5.1" xmlns="http://www.music-encoding.org/ns/mei" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <meiHead xml:id="mf03hf7">
+      <fileDesc xml:id="fryu2v9">
+         <titleStmt xml:id="t18irbj1">
             <title xml:id="sngttl">
-               <titlePart type="number">159</titlePart>
-               <titlePart type="main">Schönster Herr Jesu, Herrscher</titlePart>
+               <titlePart xml:id="t71486g" type="number">159</titlePart>
+               <titlePart xml:id="tz20jp6" type="main">Schönster Herr Jesu, Herrscher</titlePart>
             </title>
-            <respStmt>
-               <persName role="composer_melody" xml:id="cmpsrMld">unknown</persName>
-               <persName role="composer_harmonization" xml:id="cmpsrHrm" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="1163056774">Rudolf Haase</persName>
-               <persName role="encoder_metadata">Aida Amiryan-Stein</persName>
-               <persName role="encoder_music" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="1384097120">Thomas Weber</persName>
+            <respStmt xml:id="r0lehi7">
+               <persName xml:id="cmpsrMld" role="composer_melody">unknown</persName>
+               <persName xml:id="cmpsrHrm" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="1163056774" role="composer_harmonization">Rudolf Haase</persName>
+               <persName xml:id="pwtajhc1" role="encoder_metadata">Aida Amiryan-Stein</persName>
+               <persName xml:id="pu124z7" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="1384097120" role="encoder_music">Thomas Weber</persName>
             </respStmt>
          </titleStmt>
-         <pubStmt>
-            <respStmt>
-               <resp>publisher</resp>
-               <corpName auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="1397110007">
-                  <abbr>KIO</abbr>
-                  <expan>KreativInstitut.OWL</expan>
-                  <address>
-                     <addrLine>Bielefelder Str. 66a</addrLine>
-                     <addrLine>32756 Detmold</addrLine>
-                     <addrLine>Germany</addrLine>
+         <pubStmt xml:id="pgeczpg1">
+            <respStmt xml:id="rx41r801">
+               <resp xml:id="reghbht2">publisher</resp>
+               <corpName xml:id="cp461in2" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="1397110007">
+                  <abbr xml:id="a5ecsbm2">KIO</abbr>
+                  <expan xml:id="eb1ic8v1">KreativInstitut.OWL</expan>
+                  <address xml:id="ajipgeq2">
+                     <addrLine xml:id="a0el5ou1">Bielefelder Str. 66a</addrLine>
+                     <addrLine xml:id="adir5cw1">32756 Detmold</addrLine>
+                     <addrLine xml:id="a5rwmld">Germany</addrLine>
                   </address>
-                  <ptr label="WWW" target="https://kreativ.institute/de"/>
-                  <persName role="editor" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="135520258">Axel Berndt</persName>
-                  <persName role="editor">Aida Amiryan-Stein</persName>
+                  <ptr xml:id="prd5nqo1" label="WWW" target="https://kreativ.institute/de"/>
+                  <persName xml:id="p58xatc" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="135520258" role="editor">Axel Berndt</persName>
+                  <persName xml:id="p297cxy1" role="editor">Aida Amiryan-Stein</persName>
                </corpName>
-               <corpName>
-                  <name>Notengrafik Berlin</name>
-                  <address>
-                     <addrLine>Friedrichstraße 23a</addrLine>
-                     <addrLine>10969 Berlin</addrLine>
-                     <addrLine>Germany</addrLine>
+               <corpName xml:id="ca59f921">
+                  <name xml:id="n8lzoxb1">Notengrafik Berlin</name>
+                  <address xml:id="aad9pw81">
+                     <addrLine xml:id="az5xjjn2">Friedrichstraße 23a</addrLine>
+                     <addrLine xml:id="al3qr001">10969 Berlin</addrLine>
+                     <addrLine xml:id="axhnw141">Germany</addrLine>
                   </address>
-                  <ptr label="WWW" target="https://notengrafik.com"/>
+                  <ptr xml:id="pu8tjmn1" label="WWW" target="https://notengrafik.com"/>
                </corpName>
-               <persName role="editor" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="1384097120">Thomas Weber</persName>
+               <persName xml:id="pap3p67" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="1384097120" role="editor">Thomas Weber</persName>
             </respStmt>
-            <pubPlace>
-               <geogName auth="geonames" auth.uri="https://www.geonames.org/" codedval="2817537">Detmold</geogName>
+            <pubPlace xml:id="pwc1xh1">
+               <geogName xml:id="g05pzwx1" auth="geonames" auth.uri="https://www.geonames.org/" codedval="2817537">Detmold</geogName>
             </pubPlace>
-            <date isodate="2026">2026</date>
-            <availability>
-               <identifier auth="Creative Commons" auth.uri="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</identifier>
+            <date xml:id="dirp1eu2" isodate="2026">2026</date>
+            <availability xml:id="ajk7586">
+               <identifier xml:id="ihjp3fk2" auth="Creative Commons" auth.uri="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</identifier>
             </availability>
          </pubStmt>
       </fileDesc>
-      <encodingDesc>
-         <projectDesc>
-            <p>Anhaltisches Choralbuch</p>
-            <p>Digital Edition</p>
+      <encodingDesc xml:id="exvu0fr2">
+         <projectDesc xml:id="pau46qx2">
+            <p xml:id="pmghsp4">Anhaltisches Choralbuch</p>
+            <p xml:id="pfr0uj91">Digital Edition</p>
          </projectDesc>
       </encodingDesc>
-      <workList>
-         <work n="138">
-            <title sameas="#sngttl"/>
-            <composer>
-               <persName sameas="#cmpsrMld"/>
-               <persName sameas="#cmpsrHrm"/>
+      <workList xml:id="wlphydd">
+         <work xml:id="w2wmw8b1" n="138">
+            <title xml:id="tjsk0lw2" sameas="#sngttl"/>
+            <composer xml:id="cwl3bm01">
+               <persName xml:id="pwtr8za" sameas="#cmpsrMld"/>
+               <persName xml:id="p0upn1l1" sameas="#cmpsrHrm"/>
             </composer>
-            <creation label="Melodic Origin">
-               Geistl. Volksweise aus d. <date startdate="1401" enddate="1500">15. Jahrh.</date>
+            <creation xml:id="ck2luom2" label="Melodic Origin">
+               Geistl. Volksweise aus d. <date xml:id="dh4j7n21" enddate="1500" startdate="1401">15. Jahrh.</date>
             </creation>
          </work>
       </workList>
-      <manifestationList>
-         <manifestation>
-            <biblList>
-               <biblStruct>
-                  <monogr>
-                     <imprint>
-                        <title type="main" xml:lang="de">Anhaltisches Choralbuch</title>
-                        <persName role="author" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="1163056774">Rudolf Haase</persName>
-                        <corpName role="publisher" auth="GND" auth.uri="https://d-nb.info/gnd/" codedval="2009855-8">Otto Schulze</corpName>
-                        <geogName auth="geonames" auth.uri="https://www.geonames.org/" codedval="2885237">Köthen</geogName>
-                        <corpName role="engraver printer" auth="GND" auth.uri="https://d-nb.info/gnd/" codedval="64766-4">Breitkopf und Härtel</corpName>
-                        <geogName auth="geonames" auth.uri="https://www.geonames.org/" codedval="2879139">Leipzig</geogName>
-                        <bibl>
-                           <edition n="2">2nd</edition>
-                           <date notbefore="1901-12-31" evidence="preface">1902</date>
-                           <biblScope unit="page">98</biblScope>
+      <manifestationList xml:id="mgii8k6">
+         <manifestation xml:id="m7a3ml6">
+            <biblList xml:id="bj3j1ce">
+               <biblStruct xml:id="bi7wp94">
+                  <monogr xml:id="mtoabh61">
+                     <imprint xml:id="ixu45af">
+                        <title xml:id="t21iuiw1" type="main" xml:lang="de">Anhaltisches Choralbuch</title>
+                        <persName xml:id="plaw9v31" auth="GND" auth.uri="http://d-nb.info/gnd/" codedval="1163056774" role="author">Rudolf Haase</persName>
+                        <corpName xml:id="c3rlkzq1" auth="GND" auth.uri="https://d-nb.info/gnd/" codedval="2009855-8" role="publisher">Otto Schulze</corpName>
+                        <geogName xml:id="grzzti81" auth="geonames" auth.uri="https://www.geonames.org/" codedval="2885237">Köthen</geogName>
+                        <corpName xml:id="c3e5c8j1" auth="GND" auth.uri="https://d-nb.info/gnd/" codedval="64766-4" role="engraver printer">Breitkopf und Härtel</corpName>
+                        <geogName xml:id="gsjr08c" auth="geonames" auth.uri="https://www.geonames.org/" codedval="2879139">Leipzig</geogName>
+                        <bibl xml:id="b5wz9121">
+                           <edition xml:id="eoh2b7p1" n="2">2nd</edition>
+                           <date xml:id="denigga" evidence="preface" notbefore="1901-12-31">1902</date>
+                           <biblScope xml:id="bowfehw2" unit="page">98</biblScope>
                         </bibl>
                      </imprint>
                   </monogr>
@@ -96,18 +94,18 @@
       <body xml:id="m-24">
          <mdiv xml:id="m-25">
             <score xml:id="m-27">
-               <scoreDef xml:id="m-28" keysig="1f" key.pname="f" key.mode="major">
-                  <meterSig xml:id="m-29b" sym="common" count="4" unit="4"/>
-                  <pgHead func="first">
-                     <rend halign="left" valign="top" fontsize="large" fontweight="bold">159. Schönster Herr Jesu, Herrscher.</rend>
-                     <rend halign="right" valign="bottom" fontsize="small">Geistl. Volksweise aus d. <rend fontweight="bold">15</rend>. Jahrh.</rend>
+               <scoreDef xml:id="m-28" key.mode="major" key.pname="f" keysig="1f">
+                  <meterSig xml:id="m-29b" count="4" sym="common" unit="4"/>
+                  <pgHead xml:id="pfu1j8q2" func="first">
+                     <rend xml:id="re3i0zz2" fontsize="large" fontweight="bold" halign="left" valign="top">159. Schönster Herr Jesu, Herrscher.</rend>
+                     <rend xml:id="rkqkz68" fontsize="small" halign="right" valign="bottom">Geistl. Volksweise aus d. <rend xml:id="rrj8p7k2" fontweight="bold">15</rend>. Jahrh.</rend>
                   </pgHead>
-                  <staffGrp symbol="brace" bar.thru="true" xml:id="m-29">
-                     <staffDef n="1" lines="5">
-                        <clef shape="G" line="2"/>
+                  <staffGrp xml:id="m-29" bar.thru="true" symbol="brace">
+                     <staffDef xml:id="soeq0561" lines="5" n="1">
+                        <clef xml:id="cthqdl11" line="2" shape="G"/>
                      </staffDef>
-                     <staffDef n="2" lines="5">
-                        <clef shape="F" line="4"/>
+                     <staffDef xml:id="sge5cwj2" lines="5" n="2">
+                        <clef xml:id="cux0cli1" line="4" shape="F"/>
                      </staffDef>
                   </staffGrp>
                </scoreDef>
@@ -169,17 +167,18 @@
                      </staff>
                      <slur xml:id="m-131" endid="#m-126" layer="1" staff="1" startid="#m-124"/>
                      <slur xml:id="m-143" endid="#m-138" layer="1" staff="2" startid="#m-135"/>
-                     <caesura xml:id="m-165" glyph.auth="smufl" glyph.num="U+E4D1" startid="#m-130" part="%all" staff="1 2"/>
+                     <caesura xml:id="m-165" glyph.auth="smufl" glyph.num="U+E4D1" part="%all" staff="1 2" startid="#m-130"/>
                   </measure>
                   <measure xml:id="m-166" n="3">
                      <staff xml:id="m-167" n="1">
                         <layer xml:id="m-168" n="1">
-                           <app>
-                              <lem><note xml:id="m-170" dur="4" oct="4" pname="a"/>
+                           <app xml:id="a5ct2yl2">
+                              <lem xml:id="l1y9neb1" corresp="#l1ho3s51 #lgqnniz2 #l8a7cfd1">
+                                 <note xml:id="m-170" dur="4" oct="4" pname="a"/>
                                  <note xml:id="m-172" dur="4" oct="4" pname="a"/>
                               </lem>
-                              <rdg cause="Strophe_3_4">
-                                 <supplied><note xml:id="m-192" dur="2" oct="4" pname="a"/>
+                              <rdg xml:id="re126ag" cause="Strophe_3_4" corresp="#rxtib711 #rfl8w74 #rf8jrrh1">
+                                 <supplied xml:id="s2g9bv51"><note xml:id="m-192" dur="2" oct="4" pname="a"/>
                                  </supplied>
                               </rdg>
                            </app>
@@ -187,12 +186,14 @@
                            <note xml:id="m-176" dur="4" oct="4" pname="a"/>
                         </layer>
                         <layer xml:id="m-169" n="2">
-                           <app>
-                              <lem><note xml:id="m-171" dur="4" oct="4" pname="f"/>
+                           <app xml:id="ag4ad0m1">
+                              <lem xml:id="l1ho3s51" corresp="#l1y9neb1 #lgqnniz2 #l8a7cfd1">
+                                 <note xml:id="m-171" dur="4" oct="4" pname="f"/>
                                  <note xml:id="m-173" dur="4" oct="4" pname="f"/>
                               </lem>
-                              <rdg cause="Strophe_3_4">
-                                 <supplied><note xml:id="m-193" dur="2" oct="4" pname="f"/>
+                              <rdg xml:id="rxtib711" cause="Strophe_3_4" corresp="#re126ag #rfl8w74 #rf8jrrh1">
+                                 <supplied xml:id="s9ocikj2">
+                                    <note xml:id="m-193" dur="2" oct="4" pname="f"/>
                                  </supplied>
                               </rdg>
                            </app>
@@ -202,12 +203,14 @@
                      </staff>
                      <staff xml:id="m-178" n="2">
                         <layer xml:id="m-179" n="1">
-                           <app>
-                              <lem><note xml:id="m-181" dur="4" oct="4" pname="c"/>
+                           <app xml:id="a00gkbu2">
+                              <lem xml:id="lgqnniz2" corresp="#l1y9neb1 #l1ho3s51 #l8a7cfd1">
+                                 <note xml:id="m-181" dur="4" oct="4" pname="c"/>
                                  <note xml:id="m-183" dur="4" oct="4" pname="c"/>
                               </lem>
-                              <rdg cause="Strophe_3_4">
-                                 <supplied><note xml:id="m-201" dur="2" oct="4" pname="c"/>
+                              <rdg xml:id="rfl8w74" cause="Strophe_3_4" corresp="#rxtib711 #re126ag #rf8jrrh1">
+                                 <supplied xml:id="sgssbba">
+                                    <note xml:id="m-201" dur="2" oct="4" pname="c"/>
                                  </supplied>
                               </rdg>
                            </app>
@@ -215,12 +218,14 @@
                            <note xml:id="m-187" dur="4" oct="4" pname="c"/>
                         </layer>
                         <layer xml:id="m-180" n="2">
-                           <app>
-                              <lem><note xml:id="m-182" dur="4" oct="3" pname="f"/>
+                           <app xml:id="a1eoplm2">
+                              <lem xml:id="l8a7cfd1" corresp="#l1y9neb1 #l1ho3s51 #lgqnniz2">
+                                 <note xml:id="m-182" dur="4" oct="3" pname="f"/>
                                  <note xml:id="m-184" dur="4" oct="3" pname="f"/>
                               </lem>
-                              <rdg cause="Strophe_3_4">
-                                 <supplied><note xml:id="m-202" dur="2" oct="3" pname="f"/>
+                              <rdg xml:id="rf8jrrh1" cause="Strophe_3_4" corresp="#rfl8w74 #rxtib711 #re126ag">
+                                 <supplied xml:id="senjfa71">
+                                    <note xml:id="m-202" dur="2" oct="3" pname="f"/>
                                  </supplied>
                               </rdg>
                            </app>
@@ -258,23 +263,27 @@
                            <rest xml:id="m-244" dur="4" loc="4"/>
                         </layer>
                      </staff>
-                     <app>
-                        <lem><slur xml:id="m-234" endid="#m-228" layer="1" staff="1" startid="#m-225"/>
+                     <app xml:id="ajhh48l2">
+                        <lem xml:id="lm3dxtk1" corresp="#ljw6pxh1 #">
+                           <slur xml:id="m-234" endid="#m-228" layer="1" staff="1" startid="#m-225"/>
                         </lem>
-                        <rdg cause="Strophe_3"><slur xml:id="m-271" endid="#m-230" layer="1" staff="1" startid="#m-225"/>
+                        <rdg xml:id="rintv4o1" cause="Strophe_3" corresp="#ryi0ac7">
+                           <slur xml:id="m-271" endid="#m-230" layer="1" staff="1" startid="#m-225"/>
                         </rdg>
                      </app>
-                     <app>
-                        <lem><slur xml:id="m-235" endid="#m-229" layer="2" staff="1" startid="#m-227"/>
+                     <app xml:id="a5mkrol1">
+                        <lem xml:id="ljw6pxh1" corresp="#lm3dxtk1">
+                           <slur xml:id="m-235" endid="#m-229" layer="2" staff="1" startid="#m-227"/>
                         </lem>
-                        <rdg cause="Strophe_3">
-                           <supplied><slur xml:id="m-272" endid="#m-231" layer="2" staff="1" startid="#m-227"/>
+                        <rdg xml:id="ryi0ac7" cause="Strophe_3" corresp="#rintv4o1">
+                           <supplied xml:id="sfso6jq1">
+                              <slur xml:id="m-272" endid="#m-231" layer="2" staff="1" startid="#m-227"/>
                               <slur xml:id="m-283" endid="#m-241" layer="1" staff="2" startid="#m-239"/>
                               <slur xml:id="m-284" endid="#m-242" layer="2" staff="2" startid="#m-240"/>
                            </supplied>
                         </rdg>
                      </app>
-                     <caesura xml:id="m-286" glyph.auth="smufl" glyph.num="U+E4D1" startid="#m-233" part="%all" staff="1 2"/>
+                     <caesura xml:id="m-286" glyph.auth="smufl" glyph.num="U+E4D1" part="%all" staff="1 2" startid="#m-233"/>
                   </measure>
                   <measure xml:id="m-287" n="5">
                      <staff xml:id="m-288" n="1">
@@ -387,7 +396,7 @@
                            <rest xml:id="m-430" dur="2" loc="4"/>
                         </layer>
                      </staff>
-                     <caesura xml:id="m-452" glyph.auth="smufl" glyph.num="U+E4D1" startid="#m-423" part="%all" staff="1 2"/>
+                     <caesura xml:id="m-452" glyph.auth="smufl" glyph.num="U+E4D1" part="%all" staff="1 2" startid="#m-423"/>
                   </measure>
                   <measure xml:id="m-453" n="9">
                      <staff xml:id="m-454" n="1">
@@ -450,7 +459,7 @@
                      </staff>
                      <slur xml:id="m-507" endid="#m-501" layer="1" staff="1" startid="#m-499"/>
                      <slur xml:id="m-518" endid="#m-513" layer="1" staff="2" startid="#m-511"/>
-                     <caesura xml:id="m-540" glyph.auth="smufl" glyph.num="U+E4D1" startid="#m-506" part="%all" staff="1 2"/>
+                     <caesura xml:id="m-540" glyph.auth="smufl" glyph.num="U+E4D1" part="%all" staff="1 2" startid="#m-506"/>
                   </measure>
                   <measure xml:id="m-541" n="11">
                      <staff xml:id="m-542" n="1">
@@ -490,10 +499,10 @@
                            </note>
                            <note xml:id="m-590" dur="4" oct="4" pname="g"/>
                            <note xml:id="m-592" dur="4" oct="4" pname="a"/>
-                           <app>
-                              <lem><note xml:id="m-594" dur="4" oct="4" pname="a"/>
+                           <app xml:id="at8xdeh">
+                              <lem xml:id="l4a0zh31"><note xml:id="m-594" dur="4" oct="4" pname="a"/>
                               </lem>
-                              <rdg cause="Strophe_4"><rest xml:id="m-624" dur="4" loc="4"/>
+                              <rdg xml:id="rsscvc91" cause="Strophe_4"><rest xml:id="m-624" dur="4" loc="4"/>
                               </rdg>
                            </app>
                         </layer>
@@ -501,10 +510,10 @@
                            <note xml:id="m-589" dur="4" oct="4" pname="g"/>
                            <note xml:id="m-591" dur="4" oct="4" pname="e"/>
                            <note xml:id="m-593" dur="4" oct="4" pname="f"/>
-                           <app>
-                              <lem><note xml:id="m-595" dur="4" oct="4" pname="f"/>
+                           <app xml:id="ah4c84i2">
+                              <lem xml:id="lg3468w1"><note xml:id="m-595" dur="4" oct="4" pname="f"/>
                               </lem>
-                              <rdg cause="Strophe_4"><rest xml:id="m-625" dur="4" loc="4"/>
+                              <rdg xml:id="rhvd47" cause="Strophe_4"><rest xml:id="m-625" dur="4" loc="4"/>
                               </rdg>
                            </app>
                         </layer>
@@ -513,11 +522,11 @@
                         <layer xml:id="m-599" n="1">
                            <note xml:id="m-601" dur="2" oct="4" pname="c"/>
                            <note xml:id="m-603" dur="4" oct="4" pname="c"/>
-                           <app>
-                              <lem><note xml:id="m-605" dur="4" oct="4" pname="c"/>
+                           <app xml:id="aqe47mc">
+                              <lem xml:id="lnrkyau2"><note xml:id="m-605" dur="4" oct="4" pname="c"/>
                               </lem>
-                              <rdg cause="Strophe_4">
-                                 <supplied><rest xml:id="m-635" dur="4" loc="4"/>
+                              <rdg xml:id="rxv1apc1" cause="Strophe_4">
+                                 <supplied xml:id="sxlvkz6"><rest xml:id="m-635" dur="4" loc="4"/>
                                  </supplied>
                               </rdg>
                            </app>
@@ -525,11 +534,11 @@
                         <layer xml:id="m-600" n="2">
                            <note xml:id="m-602" dur="2" oct="3" pname="f"/>
                            <note xml:id="m-604" dur="4" oct="3" pname="f"/>
-                           <app>
-                              <lem><note xml:id="m-606" dur="4" oct="3" pname="f"/>
+                           <app xml:id="afo1fhj1">
+                              <lem xml:id="lb5kzas2"><note xml:id="m-606" dur="4" oct="3" pname="f"/>
                               </lem>
-                              <rdg cause="Strophe_4">
-                                 <supplied><rest xml:id="m-636" dur="4" loc="4"/>
+                              <rdg xml:id="ru2fovg1" cause="Strophe_4">
+                                 <supplied xml:id="sqv4tr61"><rest xml:id="m-636" dur="4" loc="4"/>
                                  </supplied>
                               </rdg>
                            </app>
@@ -537,7 +546,7 @@
                      </staff>
                      <slur xml:id="m-596" endid="#m-590" layer="1" staff="1" startid="#m-587"/>
                      <slur xml:id="m-597" endid="#m-591" layer="2" staff="1" startid="#m-589"/>
-                     <caesura xml:id="m-644" glyph.auth="smufl" glyph.num="U+E4D1" startid="#m-592" part="%all" staff="1 2"/>
+                     <caesura xml:id="m-644" glyph.auth="smufl" glyph.num="U+E4D1" part="%all" staff="1 2" startid="#m-592"/>
                   </measure>
                   <measure xml:id="m-645" n="13">
                      <staff xml:id="m-646" n="1">

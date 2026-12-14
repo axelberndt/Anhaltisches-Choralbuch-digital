@@ -112,26 +112,7 @@
                </scoreDef>
                <section xml:id="m-52">
                   <app>
-                     <lem>
-                        <measure xml:id="m-55r1" metcon="false" n="0">
-                           <staff xml:id="m-56" n="1">
-                              <layer xml:id="m-57" n="1">
-                                 <rest xml:id="m-59" dur="4" fontsize="small" loc="4"/>
-                              </layer>
-                              <layer xml:id="m-58" n="2">
-                                 <rest xml:id="m-60" dur="4" fontsize="small" loc="4"/>
-                              </layer>
-                           </staff>
-                           <staff xml:id="m-61" n="2">
-                              <layer xml:id="m-62" n="1">
-                                 <rest xml:id="m-64" dur="4" fontsize="small" loc="4"/>
-                              </layer>
-                              <layer xml:id="m-63" n="2">
-                                 <rest xml:id="m-65" dur="4" fontsize="small" loc="4"/>
-                              </layer>
-                           </staff>
-                        </measure>
-                     </lem>
+                     <lem/>
                      <rdg label="Auftakt in Zeile 1.2 7 zu 479 Str.2. des Bernburger Gbs." cause="Auftakt_in_Zeile_1.2_7_zu_479_Str.2._des_Bernburger_Gbs.">
                         <measure xml:id="m-55r2" metcon="false" n="0">
                            <staff xml:id="m-66" n="1">
@@ -240,9 +221,11 @@
                            <note xml:id="m-138" dur="4" oct="3" pname="g"/>
                            <note xml:id="m-140" dur="4" oct="3" pname="f"/>
                            <app>
-                              <lem><note xml:id="m-144" dur="2" oct="3" pname="e"><accid xml:id="m-145" accid="n"/></note>
+                              <lem>
+                                 <note xml:id="m-144" dur="2" oct="3" pname="e"><accid xml:id="m-145" accid="n"/></note>
                               </lem>
-                              <rdg label="Auftakt in Zeile 1.2 7 zu 479 Str.2. des Bernburger Gbs." cause="Auftakt_in_Zeile_1.2_7_zu_479_Str.2._des_Bernburger_Gbs."><note xml:id="m-171" dur="4" oct="3" pname="e"><accid xml:id="m-172" accid="n"/></note>
+                              <rdg label="Auftakt in Zeile 1.2 7 zu 479 Str.2. des Bernburger Gbs." cause="Auftakt_in_Zeile_1.2_7_zu_479_Str.2._des_Bernburger_Gbs.">
+                                 <note xml:id="m-171" dur="4" oct="3" pname="e"><accid xml:id="m-172" accid="n"/></note>
                                  <note xml:id="m-174" dur="4" oct="3" pname="e"/>
                               </rdg>
                            </app>
@@ -258,7 +241,8 @@
                            <app>
                               <lem><note xml:id="m-146" dur="2" oct="3" pname="c"/>
                               </lem>
-                              <rdg label="Auftakt in Zeile 1.2 7 zu 479 Str.2. des Bernburger Gbs." cause="Auftakt_in_Zeile_1.2_7_zu_479_Str.2._des_Bernburger_Gbs."><note xml:id="m-173" dur="4" oct="3" pname="c"/>
+                              <rdg label="Auftakt in Zeile 1.2 7 zu 479 Str.2. des Bernburger Gbs." cause="Auftakt_in_Zeile_1.2_7_zu_479_Str.2._des_Bernburger_Gbs.">
+                                 <note xml:id="m-173" dur="4" oct="3" pname="c"/>
                                  <note xml:id="m-175" dur="4" oct="3" pname="c"/>
                               </rdg>
                            </app>
@@ -272,7 +256,8 @@
                            </supplied>
                         </lem>
                         <rdg label="Auftakt in Zeile 1.2 7 zu 479 Str.2. des Bernburger Gbs." cause="Auftakt_in_Zeile_1.2_7_zu_479_Str.2._des_Bernburger_Gbs.">
-                           <supplied><fermata xml:id="m-160" form="norm" layer="1 2" shape="curved" staff="1" startid="#m-156"/>
+                           <supplied>
+                              <fermata xml:id="m-160" form="norm" layer="1 2" shape="curved" staff="1" startid="#m-156"/>
                               <fermata xml:id="m-176" form="inv" layer="1 2" shape="curved" staff="2" startid="#m-171" place="below"/>
                            </supplied>
                         </rdg>
